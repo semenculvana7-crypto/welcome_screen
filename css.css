@@ -113,7 +113,7 @@ main {
     right: -75px;
 }
 
-.hero__title {
+.hero__title, .feature__tittle{
     font-weight: 700;
     font-size: 80px;
     letter-spacing: -2.5px;
@@ -121,7 +121,7 @@ main {
     color: var(--dark);
 }
 
-.hero__desc {
+.hero__desc, .feature__desc{
     font-family: "Mulish", sans-serif;
     font-size: 20px;
     letter-spacing: -0.63px;
@@ -154,8 +154,25 @@ main {
     padding-block: 30px;
 }
 
-.companies__list {
+.companies__list{
     display: flex;
     justify-content: space-between;
     align-items: center;
+}
+.features{
+    padding-block: 120px;
+}
+.feature{
+    display: flex;
+    padding-bottom: 69px;
+    align-items: center;
+}
+.feature__img{
+    padding-right: 257px;
+}
+.feature__img1{
+    padding-left: 257px;
+}
+.feature__tittle{
+    font-size: 50px;
 }
